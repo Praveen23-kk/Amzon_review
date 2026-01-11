@@ -1,0 +1,10 @@
+flask
+pandas
+numpy
+matplotlib
+seaborn
+nltk
+vaderSentiment
+ruptures
+scikit-learn
+openpyxl
