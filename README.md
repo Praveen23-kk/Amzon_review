@@ -14,19 +14,14 @@ Amzon_review/
 │
 ├── data/
 │ └── amazon_reviews_cleaned.xlsx         # Cleaned dataset used for training
-│
 ├── models/
 │ └── sentiment_model.pkl             # Trained ML model
-│
 ├── Amazon_Dataset_cleaning_&_save_the_data.ipynb   # Notebook for data cleaning, preprocessing, and saving the dataset
 │                                
-│
 ├── app.py     # Main application file for sentiment prediction
 │                    
-│
 ├── config.py      # Configuration file for paths and model settings
-│                   
-│
+│                  
 ├── requirementss.txt     # Project dependencie
 ```
 
